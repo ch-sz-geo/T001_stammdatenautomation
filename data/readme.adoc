@@ -8,6 +8,10 @@ Bei der Bewirtschaftung eines Themas gibt es Attribute, deren Werte nicht frei e
 |===
 | Modell +
 (Version) | gültig ab | Beschreibung | Link
+| SZ_Oekomorphologie_Fliessgewaesser_V4_1
+| 2026-06-12
+| hier habe ich ein Modell mit Stammdaten auf V4_1
+| https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/0603642902d50f898e778ebcc7eee088ffaac86c/data/stammdaten.xtf[*Datei*]
 | SZ_Oekomorphologie_Fliessgewaesser_V2
 | 2026-06-12
 | Diese Datei enthält die Stammdaten des Datenmodells SZ_Oekomorphologie_Fliessgewaesser_V2.
