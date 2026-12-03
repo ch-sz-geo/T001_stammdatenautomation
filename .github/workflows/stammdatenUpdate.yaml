@@ -141,6 +141,8 @@ jobs:
 
           export FILE_URL="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/${XTF_FILE}"
           export INFO_FILE="$RUNNER_TEMP/current.txt"
+          # Full message of the (merge) commit that triggered this run
+          export COMMIT_MESSAGE="$(git log -1 --format=%B HEAD)"
 
           python3 - <<'PY'
           import os, re, sys
@@ -167,7 +169,19 @@ jobs:
           valid_from = m.group(1)
 
           model_cell = " +\n".join(models)
-          description = os.environ["ROW_DESCRIPTION"].format(model=", ".join(models))
+
+          # Beschreibung = text after "Beschreibung: " in the commit/merge message
+          dm = re.search(r"^[ \t]*Beschreibung:[ \t]*(\S.*?)[ \t]*$",
+                         os.environ["COMMIT_MESSAGE"],
+                         re.IGNORECASE | re.MULTILINE)
+          if dm:
+              description = dm.group(1)
+          else:
+              description = os.environ["ROW_DESCRIPTION"].format(model=", ".join(models))
+              print("::warning::No 'Beschreibung: ' found in commit message; using default description")
+
+          # a literal pipe would break the AsciiDoc table
+          description = description.replace("|", "\\|")
 
           with open(adoc, encoding="utf-8") as f:
               text = f.read()
