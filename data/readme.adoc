@@ -6,36 +6,50 @@ Bei der Bewirtschaftung eines Themas gibt es Attribute, deren Werte nicht frei e
 
 [cols="25%, 15%, 35%, 5%, 10%, 10%",options="header"]
 |===
-| Modell | gültig ab | Beschreibung | Link | Mehr Information Test | Was Passiert Hier |
+| Modell | gültig ab | Beschreibung | Link | Mehr Information Test | Was Passiert Hier 
 | SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V2
 | 2000-01-01
 | Diese Datei enthält die Stammdaten des Datenmodells SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V2.
 | https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/9c90e64a68f6b03c32c59e58312bf062e7dcc954/data/stammdaten.xtf[*Datei*]
+|
+|
 | SZ_Oekomorphologie_Fliessgewaesser_V5
 | 2026-12-03
 | testen wir bei direckt commit ohne merge
 | https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/d85baa83b1df4efd4b77b4f480781404f00ad015/data/stammdaten.xtf[*Datei*]
+|
+|
 | SZ_Oekomorphologie_Fliessgewaesser_V5
 | 2026-12-04
 | hier auch noch testen
 | https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/908e8d6e1d728eaf58e47b0540da66de755f3880/data/stammdaten.xtf[*Datei*]
+|
+|
 | SZ_Oekomorphologie_Fliessgewaesser_V4_1
 | 2026-06-12
 | hier habe ich ein Modell mit Stammdaten auf V4_1
 | https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/0603642902d50f898e778ebcc7eee088ffaac86c/data/stammdaten.xtf[*Datei*]
+|
+|
 | SZ_Oekomorphologie_Fliessgewaesser_V2
 | 2026-06-12
 | Diese Datei enthält die Stammdaten des Datenmodells SZ_Oekomorphologie_Fliessgewaesser_V2.
 | https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/77a6d3eb56b6822c40843aaaee1acd53f7c62726/data/stammdaten.xtf[*Datei*]
+|
+|
 | SZ_Oekomorphologie_Fliessgewaesser_V2
 | 2024-01-01
 | Diese Datei enthält die Stammdaten des Datenmodells SZ_Oekomorphologie_Fliessgewaesser_V2.
 | https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/e2ff5d74ef0bcef3c6ecb7db7953e3234f1acda9/data/stammdaten.xtf[*Datei*]
+|
+|
 | SZ_Oekomorphologie_Fliessgewaesser_V2 +
 (2025-10-25)
 | 2026-11-26
 | Diese Datei enthält die Stammdaten des Datenmodells SZ_Oekomorphologie_Fliessgewaesser_V2 (Version 2025-10-25).
 | https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/9c384eeba71354789304fcdec5eb42b9669405c4/data/stammdaten.xtf[*Datei*]
+|
+|
 | SZ_Oekomorphologie_Fliessgewaesser_V1 +
 (2024-07-24)
 | 2026-11-26
