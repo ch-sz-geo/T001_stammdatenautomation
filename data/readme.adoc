@@ -4,7 +4,7 @@ Bei der Bewirtschaftung eines Themas gibt es Attribute, deren Werte nicht frei e
 
 Änderungen am Datenmodell und/oder Änderungen an den Stammdaten führen zu Anpassungen in der Datei `+Stammdaten.xtf+`. Die nachfolgende Tabelle zeigt, welche Stammdaten bei welchem Datenmodell zu verwenden sind.
 
-[cols="30%, 20%, 40%, 10%",options="header"]
+[cols="25%, 15%, 35%, 5%, 10%, 10%",options="header"]
 |===
 | Modell | gültig ab | Beschreibung | Link | Mehr Information Test | Was Passiert Hier |
 | SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V2
