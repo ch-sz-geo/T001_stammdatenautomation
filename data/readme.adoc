@@ -7,6 +7,10 @@ Bei der Bewirtschaftung eines Themas gibt es Attribute, deren Werte nicht frei e
 [cols="25%, 15%, 35%, 5%, 10%, 10%",options="header"]
 |===
 | Modell | gültig ab | Beschreibung | Link | Mehr Information Test | Was Passiert Hier 
+| SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V3
+| 2000-01-01
+| Diese Datei enthält die Stammdaten des Datenmodells SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V3.
+| https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/9c5e29781f6a19c1f31cf5065cd500bdfc4c2052/data/stammdaten.xtf[*Datei*]
 | SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V2
 | 2000-01-01
 | Diese Datei enthält die Stammdaten des Datenmodells SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V2.
