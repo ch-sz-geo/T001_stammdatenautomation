@@ -171,7 +171,7 @@ jobs:
           model_cell = " +\n".join(models)
 
           # Beschreibung = text after "Beschreibung: " in the commit/merge message
-          dm = re.search(r"^[ \t]*Beschreibung:[ \t]*(\S.*?)[ \t]*$",
+          dm = re.search(r"^[ \t]*Stammdatenbeschreibung:[ \t]*(\S.*?)[ \t]*$",
                          os.environ["COMMIT_MESSAGE"],
                          re.IGNORECASE | re.MULTILINE)
           if dm:
