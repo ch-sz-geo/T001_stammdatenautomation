@@ -8,6 +8,10 @@ Bei der Bewirtschaftung eines Themas gibt es Attribute, deren Werte nicht frei e
 |===
 | Modell +
 (Version) | gültig ab | Beschreibung | Link
+| SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V2
+| 2000-01-01
+| Diese Datei enthält die Stammdaten des Datenmodells SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V2.
+| https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/9c90e64a68f6b03c32c59e58312bf062e7dcc954/data/stammdaten.xtf[*Datei*]
 | SZ_Oekomorphologie_Fliessgewaesser_V5
 | 2026-12-03
 | testen wir bei direckt commit ohne merge
