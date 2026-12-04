@@ -12,7 +12,7 @@
     <ili:sender>AGI SZ: FME, Python</ili:sender>
   </ili:headersection>
   <ili:datasection>
-    <Stammdaten ili:bid="ch.sz.a074.stammdaten.2000-01-01">
+    <Stammdaten ili:bid="ch.sz.a074.stammdaten.2006-01-01">
       <Einheit ili:tid="293c5b46-5938-436a-b6f7-634f93c8f8b8"><Name>Verschiebung [mm]</Name><Code>Verschiebung_mm</Code><SortierNr>0</SortierNr><Bemerkung></Bemerkung></Einheit>
       <Einheit ili:tid="f856b479-f752-46e4-9408-7df98828033c"><Name>Deformation [mm]</Name><Code>Deformation_mm</Code><SortierNr>6</SortierNr><Bemerkung></Bemerkung></Einheit>
       <Einheit ili:tid="c35cb4b3-455d-4ebd-97d0-213cb288b70f"><Name>Rotation [cm]</Name><Code>Rotation_cm</Code><SortierNr>5</SortierNr><Bemerkung></Bemerkung></Einheit>
