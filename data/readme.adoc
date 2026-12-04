@@ -9,6 +9,10 @@ Bei der Bewirtschaftung eines Themas gibt es Attribute, deren Werte nicht frei e
 | Modell +
 (Version) | gültig ab | Beschreibung | Link
 | SZ_Oekomorphologie_Fliessgewaesser_V5
+| 2026-12-03
+| testen wir bei direckt commit ohne merge
+| https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/d85baa83b1df4efd4b77b4f480781404f00ad015/data/stammdaten.xtf[*Datei*]
+| SZ_Oekomorphologie_Fliessgewaesser_V5
 | 2026-12-04
 | hier auch noch testen
 | https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/908e8d6e1d728eaf58e47b0540da66de755f3880/data/stammdaten.xtf[*Datei*]
