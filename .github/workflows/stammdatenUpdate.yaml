@@ -206,6 +206,11 @@ jobs:
               mc = re.search(r'cols="([^"]*)"', lines[start - 1])
               if mc:
                   ncols = len(mc.group(1).split(","))
+          
+          ncolsRow = ncols
+          while ncolsRow > 4:
+            row += f"| \n"
+            ncolRow -= 1
 
           # skip the header row (it may span several lines): count cell separators
           pos, seen = start + 1, 0
