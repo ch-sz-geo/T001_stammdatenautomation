@@ -210,7 +210,7 @@ jobs:
           ncolsRow = ncols
           while ncolsRow > 4:
             row += f"| \n"
-            ncolRow -= 1
+            ncolsRow -= 1
 
           # skip the header row (it may span several lines): count cell separators
           pos, seen = start + 1, 0
