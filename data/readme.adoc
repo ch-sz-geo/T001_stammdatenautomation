@@ -4,17 +4,7 @@ Bei der Bewirtschaftung eines Themas gibt es Attribute, deren Werte nicht frei e
 
 Änderungen am Datenmodell und/oder Änderungen an den Stammdaten führen zu Anpassungen in der Datei `+Stammdaten.xtf+`. Die nachfolgende Tabelle zeigt, welche Stammdaten bei welchem Datenmodell zu verwenden sind.
 
-[cols="25%, 15%, 35%, 5%, 10%",options="header"]
+[cols="30%, 20%, 40%, 10%",options="header"]
 |===
-| Modell | gültig ab | Beschreibung | Link | Mehr Information Test 
-| SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V3
-| 2001-01-01
-| Diese Datei enthält die Stammdaten des Datenmodells SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V3.
-| https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/28903acfdadcb492975fcb14dbcd63aa6915325c/data/stammdaten.xtf[*Datei*]
-| 
-| SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V3
-| 2000-01-01
-| Diese Datei enthält die Stammdaten des Datenmodells SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V3.
-| https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/50146fbb2e30e5a72d8e39d26bccfc8f972340fe/data/stammdaten.xtf[*Datei*]
-|
+| Modell | gültig ab | Beschreibung | Link 
 |===
