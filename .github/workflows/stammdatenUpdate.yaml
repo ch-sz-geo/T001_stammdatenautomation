@@ -4,12 +4,10 @@ on:
   push:
     branches: [ main, master ]
     paths:
-      - "data/stammdaten.xtf"
       - "data/Stammdaten.xtf"
   pull_request:
     branches: [ main, master ]
     paths:
-      - "data/stammdaten.xtf"
       - "data/Stammdaten.xtf"
   workflow_dispatch:
 
@@ -17,7 +15,7 @@ permissions:
   contents: write   # needed to commit the updated AsciiDoc
 
 env:
-  XTF_FILE: data/stammdaten.xtf
+  XTF_FILE: data/Stammdaten.xtf
   ADOC_FILE: data/readme.adoc     # AsciiDoc containing the table
   ROW_DESCRIPTION: "Diese Datei enthält die Stammdaten des Datenmodells {model}."
 
