@@ -5,10 +5,12 @@ on:
     branches: [ main, master ]
     paths:
       - "data/stammdaten.xtf"
+      - "data/Stammdaten.xtf"
   pull_request:
     branches: [ main, master ]
     paths:
       - "data/stammdaten.xtf"
+      - "data/Stammdaten.xtf"
   workflow_dispatch:
 
 permissions:
