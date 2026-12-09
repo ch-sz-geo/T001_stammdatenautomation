@@ -8,10 +8,6 @@ Bei der Bewirtschaftung eines Themas gibt es Attribute, deren Werte nicht frei e
 |===
 | Modell | gültig ab | Beschreibung | Link 
 | SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V3
-| 2025-01-01
-| Alles was hinter dem Tag "Stammdatenbeschreibung: " auf einer Zeile steht wird in die Beschreibung der Tabelle geschrieben. Eine neue Zeile starte mit einem Enter und nicht mit einem Zeilenumbruch.
-| https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/e625df2096e3d03eba230de36d84d60bab762a46/data/Stammdaten.xtf[*Datei*]
-| SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V3
 | 2021-01-01
 | Diese Datei enthält die Stammdaten des Datenmodells SZ_Ueberwachungsinventar_Naturgefahrenprozesse_V3.
 | https://raw.githubusercontent.com/ch-sz-geo/T001_stammdatenautomation/c3efb77afeb1e2e292394f1ef26a868c83fa88e2/data/Stammdaten.xtf[*Datei*]
