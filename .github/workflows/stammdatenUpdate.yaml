@@ -101,17 +101,20 @@ jobs:
           # Human-readable one-liner for the step summary
           fmt() {
             awk -F'\t' '
-              $1=="ILI"    { printf "INTERLIS %s: ", $2; next }
-              $1=="MODEL"  { out = out (out ? ", " : "") $2 }
-              $1=="BASKET" { out = out (out ? ", " : "") $2 }
-              END { print out }
-            ' "$1" | tr -d '\n'
+              $1=="ILI"    { ili = $2 }
+              $1=="MODEL"  { model  = model  (model  ? ", " : "") $2 }
+              $1=="BASKET" { basket = basket (basket ? ", " : "") $2 }
+              END {
+                if (ili == "" && model == "" && basket == "") { printf "-"; exit }
+                printf "INTERLIS %s / %s / %s", ili, model, basket
+              }
+            ' "$1"
           }
 
           {
             echo "### XTF comparison (\`$XTF_FILE\`)"
             echo
-            echo "| | Previous (HEAD~1) | Current (HEAD) |"
+            echo "| | Previous (base) | Current (HEAD) |"
             echo "|---|---|---|"
             echo "| Version / Model / BID | $(fmt "$RUNNER_TEMP/previous.txt") | $(fmt "$RUNNER_TEMP/current.txt") |"
             echo
