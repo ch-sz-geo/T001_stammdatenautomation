@@ -173,7 +173,7 @@ jobs:
 
           model_cell = " +\n".join(models)
 
-          # Beschreibung = text after "Beschreibung: " in the commit/merge message
+          # Beschreibung = text after "Stammdatenbeschreibung: " in the commit/merge message
           dm = re.search(r"^[ \t]*Stammdatenbeschreibung:[ \t]*(\S.*?)[ \t]*$",
                          os.environ["COMMIT_MESSAGE"],
                          re.IGNORECASE | re.MULTILINE)
@@ -181,7 +181,7 @@ jobs:
               description = dm.group(1)
           else:
               description = os.environ["ROW_DESCRIPTION"].format(model=", ".join(models))
-              print("::warning::No 'Beschreibung: ' found in commit message; using default description")
+              print("::warning::No 'Stammdatenbeschreibung: ' found in commit message; using default description")
 
           # a literal pipe would break the AsciiDoc table
           description = description.replace("|", "\\|")
